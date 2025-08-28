@@ -1,0 +1,74 @@
+[
+    {
+        "provider_id": "SAP-001",
+        "name": "Tecnica Innovations SAS.",
+        "country": "Colombia",
+        "contact_email": "contact@tecnicainnovations.com",
+        "phone": "+573002886281",
+        "address": "Calle 140 # 12 -50 Bogota ",
+        "status": "active"
+    },
+    {
+        "provider_id": "SAP-002",
+        "name": "Medi Supplies Cl.",
+        "country": "Chile",
+        "contact_email": "info@medisupplies.de",
+        "phone": "+5650926232",
+        "address": "Chile  Tech Park, 10115 Santiago",
+        "status": "active"
+    },
+    {
+        "provider_id": "SAP-003",
+        "name": "Diseno y  Soluciones Ltd.",
+        "country": "Colombia",
+        "contact_email": "hello@creativesolutions.co",
+        "phone": "+573002886281",
+        "address": "Calle 34 # 16 - 25",
+        "status": "active"
+    },
+    {
+        "provider_id": "SAP-004",
+        "name": "Industrial de Partess SA",
+        "country": "Ecuador",
+        "contact_email": "contact@industrialdepartes.ec",
+        "phone": "+33-1-23-45-67-89",
+        "address": "Quito Calle 19 # 23 -16",
+        "status": "active"
+    },
+    {
+        "provider_id": "SAP-005",
+        "name": "Nordic Manufacturing AB",
+        "country": "Sweden",
+        "contact_email": "info@nordicmanufacturing.se",
+        "phone": "+46-8-123-456-78",
+        "address": "Stockholm Business Center, 111 57 Stockholm",
+        "status": "active"
+    },
+    {
+        "provider_id": "SAP-006",
+        "name": "Aussie Components Pty Ltd",
+        "country": "Australia",
+        "contact_email": "sales@aussiecomponents.com.au",
+        "phone": "+61-2-9876-5432",
+        "address": "Sydney Tech Hub, NSW 2000",
+        "status": "active"
+    },
+    {
+        "provider_id": "SAP-007",
+        "name": "Canadian Resources Corp",
+        "country": "Canada",
+        "contact_email": "info@canadianresources.ca",
+        "phone": "+1-416-555-0199",
+        "address": "Toronto Financial District, ON M5H 3M7",
+        "status": "inactive"
+    },
+    {
+        "provider_id": "SAP-008",
+        "name": "British Engineering Ltd",
+        "country": "United Kingdom",
+        "contact_email": "enquiries@britishengineering.co.uk",
+        "phone": "+44-20-7123-4567",
+        "address": "London Tech Quarter, EC2A 4NE",
+        "status": "active"
+    }
+]
